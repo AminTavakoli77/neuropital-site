@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[2762],{16267:(e,s,t)=>{Promise.resolve().then(t.bind(t,77769))},77769:(e,s,t)=>{"use strict";t.r(s),t.d(s,{default:()=>u});var n=t(54568),r=t(34953);function u(){return(0,n.jsx)(r.By,{title:"اسناد، دستورالعمل‌ها و شواهد"})}}},e=>{e.O(0,[9664,1298,973,8703,1491,5125,4953,587,18,7358],()=>e(e.s=16267)),_N_E=e.O()}]);
