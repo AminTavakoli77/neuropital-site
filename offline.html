@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>اتصال قطع است | نوروپیتال</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #eaf5fc; color: #142c50; font-family: Vazirmatn, Tahoma, system-ui, sans-serif; text-align: center; }
+      main { padding: 24px; max-width: 26rem; }
+      h1 { font-size: 1.35rem; margin: 20px 0 8px; }
+      p { line-height: 2; margin: 0 0 20px; }
+      button { font: inherit; font-weight: 700; color: #fff; background: #0757b8; border: 0; border-radius: 16px; padding: 12px 28px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/brand/mark.svg" alt="" width="76" height="76" />
+      <h1>به اینترنت وصل نیستید</h1>
+      <p>برای حفظ محرمانگی، اطلاعات بیمارستان روی این دستگاه ذخیره نمی‌شود. پس از وصل شدن، صفحه خودکار باز می‌شود.</p>
+      <button onclick="location.reload()">تلاش دوباره</button>
+    </main>
+    <script>
+      addEventListener('online', () => location.reload());
+    </script>
+  </body>
+</html>

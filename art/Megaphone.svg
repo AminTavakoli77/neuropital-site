@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><defs>
+<linearGradient id="b" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#4AA0FF"/><stop offset=".55" stop-color="#1C6BE6"/><stop offset="1" stop-color="#0A48B4"/></linearGradient>
+<linearGradient id="k" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#2F72EC"/><stop offset="1" stop-color="#0B3496"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#3FE0C5"/><stop offset="1" stop-color="#079495"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3DEEE"/></linearGradient>
+<linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F8FD"/><stop offset=".5" stop-color="#B4C4DA"/><stop offset="1" stop-color="#8398B8"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFD45E"/><stop offset="1" stop-color="#E79A12"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#FF7D91"/><stop offset="1" stop-color="#DC2648"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="d" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.4" flood-color="#0B3A8C" flood-opacity=".22"/></filter>
+<filter id="e" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#0B2E70" flood-opacity=".32"/></filter>
+</defs><g filter="url(#d)"><path d="M22 58l13-2 6 24q1 5-4 6l-4 .500q-5 .500-6.500-4.500z" fill="url(#k)"/><path d="M16 38l14-3 3 26-13 1q-12 0-13-11-1-11 9-13z" fill="url(#b)"/><path d="M29 35Q46 31 60 14l9 56Q51 58 32 61q-5-13-3-26z" fill="url(#s)"/>
+<ellipse cx="65" cy="41" rx="12.500" ry="30.500" transform="rotate(-9 65 41)" fill="url(#b)"/><ellipse cx="66.500" cy="41" rx="8.500" ry="24.500" transform="rotate(-9 66.500 41)" fill="url(#k)"/><ellipse cx="63" cy="42" rx="5.500" ry="9" transform="rotate(-9 63 42)" fill="url(#s)"/></g>
+<path d="M82 21l7-7M85 37l8-2M84 52l8 4" stroke="#14BFC4" stroke-width="4.200" stroke-linecap="round"/></svg>

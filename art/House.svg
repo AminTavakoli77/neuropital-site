@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><defs>
+<linearGradient id="b" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#4AA0FF"/><stop offset=".55" stop-color="#1C6BE6"/><stop offset="1" stop-color="#0A48B4"/></linearGradient>
+<linearGradient id="k" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#2F72EC"/><stop offset="1" stop-color="#0B3496"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#3FE0C5"/><stop offset="1" stop-color="#079495"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3DEEE"/></linearGradient>
+<linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F8FD"/><stop offset=".5" stop-color="#B4C4DA"/><stop offset="1" stop-color="#8398B8"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFD45E"/><stop offset="1" stop-color="#E79A12"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#FF7D91"/><stop offset="1" stop-color="#DC2648"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="d" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.4" flood-color="#0B3A8C" flood-opacity=".22"/></filter>
+<filter id="e" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#0B2E70" flood-opacity=".32"/></filter>
+</defs><g filter="url(#d)"><rect x="68" y="16" width="12" height="24" rx="2" fill="url(#k)"/><path d="M18 42 48 15l30 27v42q0 3-3 3H21q-3 0-3-3z" fill="url(#s)"/><path d="M43.500 9.500q4.500-4 9 0L89 42q3 3.500 0 7t-7 .500L48 20 14 49.500q-4 3-7-.500t0-7z" fill="url(#b)"/><path d="M10 43 45 11.500q3-2.500 6 0" fill="none" stroke="#B5D8FF" stroke-width="1.700" stroke-linecap="round" opacity=".8"/></g>
+<path d="M43.500 43h9v9.500H62v9h-9.500V71h-9v-9.500H34v-9h9.500z" fill="url(#b)" filter="url(#e)"/>
+<g filter="url(#e)"><path d="M4 87q-3-11 8-12 5-9 12-1 8 3 5 13z" fill="#35C46B"/><path d="M66 87q-3-11 7-12 5-7 11-1 10 2 9 13z" fill="#22AD58"/></g></svg>
