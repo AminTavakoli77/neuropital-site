@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[6582],{48329:(e,s,t)=>{"use strict";t.r(s),t.d(s,{default:()=>u});var n=t(54568),r=t(34953);function u(){return(0,n.jsx)(r.By,{title:"دستورالعمل‌ها و مستندات پرستاری"})}},71827:(e,s,t)=>{Promise.resolve().then(t.bind(t,48329))}},e=>{e.O(0,[9664,3835,973,8703,2452,1491,2923,587,18,7358],()=>e(e.s=71827)),_N_E=e.O()}]);

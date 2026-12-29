@@ -2,8 +2,8 @@
  * سرویس‌ورکر نوروپیتال: فقط فایل‌های ثابت ظاهر برنامه و صفحه «آفلاین» نگه داشته می‌شوند.
  * پاسخ‌های /api و خود صفحه‌ها هرگز ذخیره نمی‌شوند تا اطلاعات بیماران روی دستگاه نماند.
  */
-const CACHE = 'neuropital-static-v1';
-const SHELL = ['/offline.html', '/brand/mark.svg', '/brand/icon-192.png'];
+const CACHE = 'neuropital-static-v2';
+const SHELL = ['/offline.html', '/brand/mark-dark.webp', '/brand/icon-192.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
